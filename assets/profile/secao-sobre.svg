@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E4B8B"/>
+      <stop offset="1" stop-color="#7E57C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="76" rx="16" fill="url(#bg)"/>
+  <rect x="24" y="22" width="8" height="32" rx="4" fill="#C3A6FF"/>
+  <text x="52" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Sobre mim</text>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D1B4E"/>
+      <stop offset="1" stop-color="#5E4B8B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="18" fill="url(#bg)"/>
+  <text x="600" y="56" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#C3A6FF">Muito obrigada pela atenção.</text>
+</svg>

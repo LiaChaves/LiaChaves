@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D1B4E"/>
+      <stop offset="1" stop-color="#5E4B8B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <circle cx="1060" cy="70" r="100" fill="#C3A6FF" opacity="0.12"/>
+  <circle cx="1130" cy="310" r="70" fill="#C3A6FF" opacity="0.10"/>
+  <circle cx="70" cy="330" r="55" fill="#C3A6FF" opacity="0.08"/>
+  <circle cx="60" cy="52" r="8" fill="#FF5F57"/>
+  <circle cx="88" cy="52" r="8" fill="#FEBC2E"/>
+  <circle cx="116" cy="52" r="8" fill="#28C840"/>
+  <text x="60" y="155" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF">Oi, eu sou a Lilian</text>
+  <text x="60" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#C3A6FF">Estudante de Ciência da Computação</text>
+  <text x="60" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#EDE7F6">Automação · MCP · APIs para LLMs e IA generativa</text>
+  <text x="60" y="312" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#C3A6FF">lilian@octoreach:~$ construindo ferramentas para o meu dia a dia</text>
+</svg>
