@@ -2,7 +2,7 @@
   <img src="logo.png" alt="OctoReach" width="300">
 </p>
 
-![Oi, eu sou a Lilian](assets/profile/hero.svg)
+![Oie, sou a Lilian](assets/profile/hero.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lilian-chaves-da-silva-183790180/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
