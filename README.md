@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="logo.png" alt="OctoReach" width="300">
-</p>
-
 ![Oie, sou a Lilian](assets/profile/hero.svg)
 
 <p align="center">
